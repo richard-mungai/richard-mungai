@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Richard Mungai
 
-<!--
-**richard-mungai/richard-mungai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Oklahoma State University–Tulsa, graduating in December 2027. I'm interested in software engineering and building practical applications that solve everyday problems.
 
-Here are some ideas to get you started:
+## Technical skills
+- Languages: Java, Python, C, C++ and SQL
+- Data structures and algorithms
+- Object-oriented programming
+- Database design and computer networking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on
+- Java shift earnings tracker
+- Strengthening my software development fundamentals
+
+## Career interests
+Software engineering, backend development and IT internships.
